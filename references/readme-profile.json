@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 240｜Crayon Visual Diary: keeps only the single moment, gesture or relationship most worth remembering in a photo and draws it as a page from a private visual diary — loose oil pastel and crayon, simplified forms, outlines left open, broken edges, paper grain and waxy drag, uneven coverage and hesitant strokes, deliberately stopped before it is finished — with a small subject placed off-centre, at an edge or cropped, people shown in natural unposed movement with anonymous faces, in a soft warm earthy palette from the photo (warm ivory, blue-grey, plant green, terracotta, apricot brown, dusty pink) plus one or two warm highlights, lots of blank paper and a few casual handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-240 or asks for oil pastel or crayon journal sketches, unfinished visual-diary drawings from a photo.",
-  "short_description": "蜡笔视觉日记：把照片收成一页没画完的油画棒蜡笔日记，小主体、暖土色、大量空白",
+  "short_description": "偏角蜡笔涂鸦·主动停笔·毛边日记纸：把照片收成一页没画完的油画棒蜡笔日记，小主体、暖土色、大量空白",
   "zh-CN": {
-    "name": "蜡笔视觉日记",
+    "name": "偏角蜡笔涂鸦·主动停笔·毛边日记纸",
+    "old_name": "蜡笔视觉日记",
+    "open": "用蜡笔在粗纸的一角擦出几笔，还没收口就散进了纸纹里，旁边斜着写上几行细字，像顺手记下来的念头。",
+    "points": [
+      {
+        "title": "小鸟抬嘴指着细字",
+        "text": "蓝鸟那张，身子是团亮蓝，尾羽带一抹红，在米白纸上最扎眼。眼睛先落在鸟身上，顺着抬起的尖嘴往右上走，正好接住那几行字。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "白盘边改行当了咖啡杯",
+        "text": "黑皮诗集那张，原图右侧只露一截白盘边，画里偏添上杯耳和咖啡。凭这几笔它改行成了热饮杯，跟黑书一搭，右边空处也有了着落。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "提示词里有个词叫「主动停笔」，管的是画到哪儿就收手。要紧处下实笔，衣摆和背景涂一半就松手。写时点明哪块画实，其余写上轮廓断开、散进纸里就行。",
+    "trick_prompt": "暖米白粗纹纸油画棒手绘，小主体偏在一角，四周大留白。关键处画实，其余轮廓断开、散进纸里，留蜡质颗粒，旁配手写短句。",
+    "when": "颜色清楚、裁出一角就够画的日常照片：桌上的书、坐着的小狗、彩墙阳台或日出山脊。",
     "tagline": "把照片收成一页没画完的蜡笔视觉日记：小主体、暖土色、大量空白。",
     "look": "只留下照片里一个最值得记住的瞬间、动作或关系，画成私人视觉日记里的一页：松散的油画棒和蜡笔，形体简化，轮廓不闭合，边缘破碎，看得见纸面颗粒、蜡的摩擦、不均匀的覆盖和迟疑的笔触，只在关键处留几笔细节，其余故意停笔没画完。主体小，可以偏心、贴边或被裁切；人物是没摆拍的自然动作，五官匿名。颜色从照片色温里来，是暖象牙、柔蓝灰、植物绿、陶土红、杏褐、灰粉这类低饱和暖色，再留一两处暖色亮点。大片空白里随手写着几个字或一小句，像旅行手记。",
     "traits": ["油画棒蜡笔", "未完成", "小尺度留白", "暖象牙土色", "私人日记", "匿名动作"],
