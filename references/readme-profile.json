@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 240｜Crayon Visual Diary: keeps only the single moment, gesture or relationship most worth remembering in a photo and draws it as a page from a private visual diary — loose oil pastel and crayon, simplified forms, outlines left open, broken edges, paper grain and waxy drag, uneven coverage and hesitant strokes, deliberately stopped before it is finished — with a small subject placed off-centre, at an edge or cropped, people shown in natural unposed movement with anonymous faces, in a soft warm earthy palette from the photo (warm ivory, blue-grey, plant green, terracotta, apricot brown, dusty pink) plus one or two warm highlights, lots of blank paper and a few casual handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-240 or asks for oil pastel or crayon journal sketches, unfinished visual-diary drawings from a photo.",
+  "skill_description": "XXD Panel 240｜Corner Crayon Doodle: keeps only the single moment, gesture or relationship most worth remembering in a photo and draws it as a page from a private visual diary — loose oil pastel and crayon, simplified forms, outlines left open, broken edges, paper grain and waxy drag, uneven coverage and hesitant strokes, deliberately stopped before it is finished — with a small subject placed off-centre, at an edge or cropped, people shown in natural unposed movement with anonymous faces, in a soft warm earthy palette from the photo (warm ivory, blue-grey, plant green, terracotta, apricot brown, dusty pink) plus one or two warm highlights, lots of blank paper and a few casual handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-240 or asks for oil pastel or crayon journal sketches, unfinished visual-diary drawings from a photo.",
   "short_description": "偏角蜡笔涂鸦·主动停笔·毛边日记纸：把照片收成一页没画完的油画棒蜡笔日记，小主体、暖土色、大量空白",
   "zh-CN": {
     "name": "偏角蜡笔涂鸦·主动停笔·毛边日记纸",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Crayon Visual Diary",
+    "name": "Corner Crayon Doodle · Left Unfinished · Rough Diary Page",
+    "old_name": "Crayon Visual Diary",
+    "open": "A few crayon strokes are rubbed into one corner of rough paper, then trail off into the grain before the drawing is finished. A few slim lines of handwriting sit at an angle beside them, like thoughts jotted down on the spot.",
+    "points": [
+      {
+        "title": "The bird's beak points to the fine handwriting",
+        "text": "In the blue bird image, its body is a bright blue shape, with a touch of red in the tail feathers. It stands out most on the warm off-white paper. Your eye lands on the bird first, then follows its raised, pointed beak up and to the right, straight to the few lines of writing.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "A white plate edge turns into a coffee cup",
+        "text": "In the black poetry book image, the original photo shows only part of a white plate at the right edge. The drawing adds a handle and coffee. Those few strokes turn it into a coffee cup, filling the empty space to the right of the black book.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "One phrase in the prompt is “deliberately unfinished”. It tells the model where to stop drawing. Press firmly where the details matter; let the hem and background go only halfway, then stop. Say which parts should be fully drawn. For the rest, ask for broken outlines that fade into the paper.",
+    "trick_prompt": "Hand-drawn oil pastel on warm off-white rough-textured paper, a small subject set off to one corner, generous blank space all around. Draw the key details fully; let the remaining outlines break off and fade into the paper, leaving waxy grain. Add a short handwritten phrase beside it.",
+    "when": "Everyday photos with clear colours that can be cropped down to one corner: a book on a table, a small dog sitting, a balcony with a painted wall, or a sunrise over a mountain ridge.",
     "tagline": "Turns a photo into an unfinished crayon diary page: a small subject, warm earth tones and lots of blank paper.",
     "look": "Only the one moment, gesture or relationship most worth remembering in your photo is kept and drawn as a page from a private visual diary: loose oil pastel and crayon, simplified forms, outlines left open and broken edges, with paper grain, waxy drag, uneven coverage and hesitant strokes visible. Detail appears only in a few key places and the rest is deliberately left unfinished. The subject is small and may sit off-centre, against an edge or cropped; people are caught in natural, unposed movement with anonymous faces. Colours come from the photo's colour temperature: low-saturation warm tones such as warm ivory, soft blue-grey, plant green, terracotta, apricot brown and dusty pink, with one or two warm highlights. A few casual handwritten words or a short line sit in the blank paper, like a travel journal.",
     "traits": ["Oil pastel and crayon", "Unfinished", "Small subject, open space", "Warm ivory and earth", "Private diary", "Anonymous gestures"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "クレヨンの視覚日記",
-    "tagline": "写真を、描ききらないクレヨンの視覚日記の一頁にします。小さな主役、暖かな土色、広い空白。",
+    "name": "片隅のクレヨン落書き・あえて描ききらない・ざら紙の日記帳",
+    "old_name": "クレヨンの視覚日記",
+    "open": "ざらついた紙の片隅にクレヨンをこすりつけて数筆描き、描き切る前に紙目へほどけさせます。そばに細い字を斜めに数行添えると、ふと思いついたことをそのまま書き留めたようです。",
+    "points": [
+      {
+        "title": "小鳥のくちばしが細字を指す",
+        "text": "青い鳥の絵では、体が明るい青のかたまりで、尾羽に赤が少し入っています。生成り色の紙の上で、そこがひときわ目を引きます。まず鳥の体に目が止まり、上を向いた尖ったくちばしをたどると、ちょうど右上の数行の字へ視線がつながります。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "白い皿の縁がコーヒーカップに早変わり",
+        "text": "黒い表紙の詩集の絵では、元の写真の右側に白い皿の縁が少しだけ見えます。絵では取っ手とコーヒーが描き足され、数筆加わるだけで、温かい飲み物のカップに早変わりしています。黒い本と組み合わさり、右側の余白にも自然な居場所ができています。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "プロンプトにある「あえて描ききらない」は、どこまで描いて手を止めるかを決める言葉です。大事な部分にはしっかり色を置き、衣服の裾や背景は半分ほど塗ったところで止めます。どこを描き込むかを示し、それ以外は輪郭を途切れさせて紙に散らす、と書けば十分です。",
+    "trick_prompt": "生成り色のざら紙にオイルパステルで手描き。小さな主役を片隅に寄せ、周囲には大きな余白。要所はしっかり描き込み、それ以外は輪郭を途切れさせて紙に散らし、オイルパステルの粒感を残す。そばに手書きの短い言葉。",
+    "when": "色がはっきりしていて、日常の写真から一角を切り取るだけで絵になるもの。テーブルの本、座っている小さな犬、カラフルな壁のあるバルコニー、日の出の山並みなどです。",
+    "tagline": "写真を、描きかけのクレヨンの日記ページに仕立てます。小さな主役、暖かな土色、たっぷりの余白。",
     "look": "写真でいちばん覚えておきたい瞬間、動き、関係を一つだけ残し、私的な視覚日記の一頁として描きます。ゆるいオイルパステルとクレヨンで、形は簡略化され、輪郭は閉じきらず、縁は崩れ、紙の粒子、蝋の擦れ、むらのある塗り、ためらう筆致が見えます。細部は要所に少しだけ残し、ほかはわざと途中で手を止めています。主役は小さく、中心から外したり、端に寄せたり、切れていたりします。人物はポーズをとらない自然な動きで、顔立ちは匿名です。色は写真の色温度から取った低彩度の暖色で、暖かな象牙色、柔らかな青灰、植物の緑、テラコッタ、杏色がかった茶、くすんだピンクに、暖色の明るい点を一、二か所。広い空白には、旅の手記のように、さりげない手書きの数語か短い一文が入ります。",
-    "traits": ["オイルパステルとクレヨン", "描きかけ", "小さな主役と余白", "暖かな象牙色と土色", "私的な日記", "匿名の動き"],
+    "traits": ["オイルパステルとクレヨン", "描きかけ", "小さな主役と余白", "暖かな生成り色と土色", "個人的な日記", "匿名のしぐさ"],
     "good": [
       "自然に撮れた暮らしの瞬間：手をつないで道を渡る、しゃがんで靴ひもを結ぶ、日なたの猫",
       "旅の小さなかけら：車窓の畑、海辺の後ろ姿、朝食のテーブルの一角",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "크레용 시각 일기",
-    "tagline": "사진을 다 그리지 않은 크레용 시각 일기 한 장으로 담습니다. 작은 주인공, 따뜻한 흙색, 넓은 빈칸.",
+    "name": "귀퉁이 크레용 낙서 · 의도적 멈춤 · 거친 종이 일기장",
+    "old_name": "크레용 시각 일기",
+    "open": "거친 종이 한쪽 귀퉁이에 크레용으로 몇 번 쓱 문질러 그어요. 선을 다 닫기 전에 종이 결 속으로 흩어지고, 옆에는 가느다란 글씨 몇 줄이 비스듬히 적혀 있어요. 문득 떠오른 생각을 적어 둔 것 같아요.",
+    "points": [
+      {
+        "title": "새의 부리가 가리키는 가는 글씨",
+        "text": "파란 새 그림은 몸이 선명한 파란 덩어리고, 꼬리깃에 빨간빛이 살짝 들어가 있어 미색 종이 위에서 가장 눈에 띄어요. 눈길이 먼저 새의 몸에 닿고, 위로 든 뾰족한 부리를 따라 오른쪽 위로 가면 글씨 몇 줄과 딱 이어져요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "커피잔이 된 흰 접시 가장자리",
+        "text": "검은 표지 시집 그림은 원본 사진 오른쪽에 흰 접시 가장자리가 조금만 보여요. 그림에는 잔 손잡이와 커피가 더해졌어요. 몇 번 그은 선으로 접시가 따뜻한 음료잔으로 둔갑하고, 검은 책과 어울려 오른쪽 빈자리도 채워져요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "프롬프트에 '의도적으로 멈춰'라는 말이 있어요. 어디까지 그리고 멈출지 정하는 말이에요. 중요한 부분은 힘주어 그려요. 옷자락과 배경은 반쯤 칠하고 손을 떼요. 쓸 때는 어느 부분을 꽉 채울지 짚고, 나머지는 윤곽선을 끊어 종이 속으로 흩어지게 한다고 적으면 돼요.",
+    "trick_prompt": "따뜻한 미색의 거친 결 종이에 오일 파스텔 손그림, 작은 주제는 한쪽 귀퉁이에 치우쳐 있고 사방에 넓은 여백. 중요한 부분은 꽉 채워 그리고, 나머지는 윤곽선을 끊어 종이 속으로 흩어지게 하며, 왁스 입자감을 살리고 옆에 손글씨 짧은 문구",
+    "when": "색이 또렷하고 한 귀퉁이만 잘라 그려도 충분한 일상 사진에 잘 맞아요. 탁자 위 책, 앉아 있는 작은 개, 색색의 벽이 있는 발코니, 해 뜨는 산등성이 같은 장면이에요.",
+    "tagline": "사진을 미완성 크레용 그림으로 엮어 한 페이지의 시각 일기로 담아요. 작은 소재, 따뜻한 흙빛, 넉넉한 여백.",
     "look": "사진에서 가장 기억할 만한 순간, 동작, 관계 하나만 남겨 개인 시각 일기의 한 페이지로 그립니다. 느슨한 오일 파스텔과 크레용으로, 형태는 단순하고 윤곽은 닫히지 않으며 가장자리는 부서지고, 종이 입자, 밀랍이 긁힌 자국, 고르지 않은 칠, 머뭇거리는 붓질이 보입니다. 세부는 중요한 곳에만 조금 남기고 나머지는 일부러 그리다 멈춥니다. 주인공은 작고, 한쪽으로 치우치거나 가장자리에 붙거나 잘려 있어도 됩니다. 사람은 꾸미지 않은 자연스러운 동작에 이목구비는 익명입니다. 색은 사진의 색온도에서 온 저채도 따뜻한 색으로, 따뜻한 상아색, 부드러운 청회색, 식물 초록, 테라코타, 살구빛 갈색, 탁한 분홍에 따뜻한 밝은 점을 한두 곳 남깁니다. 넓은 빈 종이에는 여행 수첩처럼 무심한 손글씨 몇 글자나 짧은 한 줄이 적힙니다.",
-    "traits": ["오일 파스텔과 크레용", "미완성", "작은 주인공과 여백", "따뜻한 상아색과 흙색", "개인 일기", "익명의 동작"],
+    "traits": ["오일 파스텔", "미완성", "작은 소재와 넓은 여백", "따뜻한 상아빛과 흙빛", "사적인 일기", "익명의 몸짓"],
     "good": [
       "자연스럽게 찍힌 일상 순간: 손잡고 길 건너기, 쪼그려 신발 끈 묶기, 햇볕 쬐는 고양이",
       "여행 중의 작은 조각: 차창 밖 들판, 바닷가의 뒷모습, 아침 식탁 한 구석",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "يوميات بصرية بأقلام الشمع",
-    "tagline": "يحوّل الصورة إلى صفحة غير مكتملة من يوميات بأقلام الشمع: عنصر صغير وألوان ترابية دافئة وورق فارغ كثير.",
+    "name": "خربشة شمعية في زاوية · توقف مقصود · ورق يوميات بحواف خشنة",
+    "old_name": "يوميات بصرية بأقلام الشمع",
+    "open": "تمرّ بضع ضربات من الألوان الشمعية على زاوية من ورق خشن، ثم تتلاشى في نسيج الورق قبل أن تكتمل. وبجانبها، تميل بضعة أسطر رفيعة كأنها فكرة دُوّنت على عجل.",
+    "points": [
+      {
+        "title": "منقار الطائر يشير إلى الكتابة الرفيعة",
+        "text": "في صورة الطائر الأزرق، يبدو جسمه كتلة زرقاء زاهية، وعلى ريش ذيله لمسة حمراء تلفت النظر على الورق العاجي. تقع العين أولاً على جسم الطائر، ثم تتبع منقاره المدبب المرفوع نحو أعلى اليمين، حيث تلتقي بالأسطر القليلة.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "حافة الطبق الأبيض تتحول إلى فنجان قهوة",
+        "text": "في صورة المجموعة الشعرية ذات الغلاف الأسود، لا يظهر في الصورة الأصلية على اليمين سوى جزء من حافة طبق أبيض. لكن الرسم أضاف إلى الحافة عروة فنجان وقهوة. وبهذه الخطوط القليلة تحولت الحافة إلى فنجان لمشروب ساخن، ومع الكتاب الأسود صار للفراغ على اليمين ما يشغله.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "في الموجّه عبارة «توقف عن الرسم عمداً»، وهي تحدد الموضع الذي ينتهي عنده الرسم. تُرسم التفاصيل المهمة بضربات واضحة، ثم يُترك الرسم غير مكتمل عند حافة الثوب وفي الخلفية. حدّد عند الكتابة الأجزاء المرسومة بالكامل، واذكر أن بقية الخطوط تنقطع وتتلاشى في الورق.",
+    "trick_prompt": "رسم يدوي بالباستيل الزيتي على ورق عاجي دافئ خشن الملمس، عنصر صغير مائل إلى إحدى الزوايا، ومساحة بيضاء واسعة من حوله. تُرسم التفاصيل المهمة بالكامل، أما بقية الخطوط الخارجية فتنقطع وتتلاشى في الورق، مع إبقاء حبيبات الشمع وإضافة عبارة قصيرة مكتوبة بخط اليد بجانبه.",
+    "when": "صور يومية ألوانها واضحة، ويكفي رسم جزء صغير منها: كتاب على طاولة، أو كلب صغير جالس، أو شرفة ذات جدار ملوّن، أو حافة جبل عند الشروق.",
+    "tagline": "يحوّل الصورة إلى صفحة غير مكتملة من يوميات بصرية بالباستيل الزيتي والألوان الشمعية: عنصر صغير، وألوان ترابية دافئة، ومساحة واسعة من الورق الفارغ.",
     "look": "لا يبقى من صورتك إلا لحظة أو حركة أو علاقة واحدة هي الأجدر بالتذكّر، وتُرسم صفحةً من يوميات بصرية خاصة: باستيل زيتي وأقلام شمع حرّة، وأشكال مبسّطة، وحدود مفتوحة وحواف متكسرة، مع ظهور حبيبات الورق واحتكاك الشمع والتغطية غير المتساوية والضربات المترددة. لا تظهر التفاصيل إلا في مواضع قليلة أساسية، ويُترك الباقي عمداً دون إكمال. العنصر صغير، وقد يكون بعيداً عن المركز أو ملاصقاً للحافة أو مقتطعاً؛ والأشخاص في حركة طبيعية غير متكلّفة بوجوه مجهولة الملامح. الألوان مستمدة من حرارة ألوان الصورة: درجات دافئة قليلة التشبع كالعاجي الدافئ والأزرق الرمادي الناعم والأخضر النباتي والطيني والبني المشمشي والوردي الرمادي، مع نقطة أو نقطتين مضيئتين دافئتين. وفي الورق الفارغ كلمات قليلة أو سطر قصير بخط يد عفوي، كأنه دفتر رحلة.",
-    "traits": ["باستيل زيتي وأقلام شمع", "غير مكتمل", "عنصر صغير وفراغ", "عاجي دافئ وألوان ترابية", "يوميات خاصة", "حركات مجهولة الملامح"],
+    "traits": ["الباستيل الزيتي والألوان الشمعية", "غير مكتمل", "عنصر صغير ومساحة بيضاء واسعة", "عاجي دافئ وألوان ترابية", "يوميات خاصة", "إيماءات مجهولة الهوية"],
     "good": [
       "لحظات يومية عفوية: يدان متشابكتان تعبران الطريق، انحناء لربط حذاء، قطة في الشمس",
       "شذرات صغيرة من رحلة: حقول من نافذة قطار، ظهر شخص على البحر، زاوية من مائدة الفطور",

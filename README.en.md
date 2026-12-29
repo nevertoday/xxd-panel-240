@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 240｜Crayon Visual Diary
+# XXD Panel 240｜Corner Crayon Doodle · Left Unfinished · Rough Diary Page
 
 **Turns a photo into an unfinished crayon diary page: a small subject, warm earth tones and lots of blank paper.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A few crayon strokes are rubbed into one corner of rough paper, then trail off into the grain before the drawing is finished. A few slim lines of handwriting sit at an angle beside them, like thoughts jotted down on the spot.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="The bird&#x27;s beak points to the fine handwriting"><br><strong>The bird's beak points to the fine handwriting</strong><br>In the blue bird image, its body is a bright blue shape, with a touch of red in the tail feathers. It stands out most on the warm off-white paper. Your eye lands on the bird first, then follows its raised, pointed beak up and to the right, straight to the few lines of writing.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A white plate edge turns into a coffee cup"><br><strong>A white plate edge turns into a coffee cup</strong><br>In the black poetry book image, the original photo shows only part of a white plate at the right edge. The drawing adds a handle and coffee. Those few strokes turn it into a coffee cup, filling the empty space to the right of the black book.</td>
+  </tr>
+</table>
+
+**Steal this trick:** One phrase in the prompt is “deliberately unfinished”. It tells the model where to stop drawing. Press firmly where the details matter; let the hem and background go only halfway, then stop. Say which parts should be fully drawn. For the rest, ask for broken outlines that fade into the paper.
+
+Copy this line:
+
+> Hand-drawn oil pastel on warm off-white rough-textured paper, a small subject set off to one corner, generous blank space all around. Draw the key details fully; let the remaining outlines break off and fade into the paper, leaving waxy grain. Add a short handwritten phrase beside it.
+
+**When to use it:** Everyday photos with clear colours that can be cropped down to one corner: a book on a table, a small dog sitting, a balcony with a painted wall, or a sunrise over a mountain ridge.
+
+**Formerly:** Crayon Visual Diary<br>**Keywords:** Oil pastel and crayon · Unfinished · Small subject, open space · Warm ivory and earth · Private diary · Anonymous gestures
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 240 prompt.
 
-- **What it looks like:** Only the one moment, gesture or relationship most worth remembering in your photo is kept and drawn as a page from a private visual diary: loose oil pastel and crayon, simplified forms, outlines left open and broken edges, with paper grain, waxy drag, uneven coverage and hesitant strokes visible. Detail appears only in a few key places and the rest is deliberately left unfinished. The subject is small and may sit off-centre, against an edge or cropped; people are caught in natural, unposed movement with anonymous faces. Colours come from the photo's colour temperature: low-saturation warm tones such as warm ivory, soft blue-grey, plant green, terracotta, apricot brown and dusty pink, with one or two warm highlights. A few casual handwritten words or a short line sit in the blank paper, like a travel journal.
-- **Keywords:** Oil pastel and crayon · Unfinished · Small subject, open space · Warm ivory and earth · Private diary · Anonymous gestures
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
